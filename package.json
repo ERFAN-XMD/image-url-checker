@@ -1,0 +1,23 @@
+{
+  "name": "image-url-checker",
+  "version": "1.0.0",
+  "description": "Validate image URLs and check live image content type with fetch.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "image",
+    "url",
+    "validation",
+    "api",
+    "nodejs"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
